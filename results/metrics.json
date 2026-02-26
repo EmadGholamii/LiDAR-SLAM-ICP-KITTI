@@ -1,0 +1,67 @@
+{
+  "dataset": "KITTI supplied sequence",
+  "sequence": "00",
+  "frame_count": 142,
+  "first_frame_id": 0,
+  "last_frame_id": 141,
+  "map_points": 48662,
+  "parameters": {
+    "voxel_size_m": 0.5,
+    "max_correspondence_distance_m": 2.0,
+    "max_iterations_per_frame": 100,
+    "min_fitness": 0.25,
+    "max_inlier_rmse_m": 1.0
+  },
+  "initial_pair": {
+    "target_frame": 0,
+    "source_frame": 1,
+    "source_to_target_transform": [
+      [
+        0.9999956609192969,
+        -0.0026354366420278377,
+        -0.001316288831652367,
+        0.6649496907198155
+      ],
+      [
+        0.002632384883277064,
+        0.9999938560301077,
+        -0.0023148330099290867,
+        -0.03489629382828292
+      ],
+      [
+        0.0013223813401479667,
+        0.0023113579868593434,
+        0.999996454459638,
+        0.03834871990511634
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fitness": 0.9883774988377498,
+    "rmse_m": 0.4068029556581389
+  },
+  "registration": {
+    "mean_fitness": 0.9974833695662574,
+    "mean_inlier_rmse_m": 0.24149769236568114,
+    "min_fitness": 0.9651582311101948,
+    "registration_and_loading_seconds": 19.30315510000014
+  },
+  "trajectory_evaluation": {
+    "coordinate_mode": "approximate_axis_conversion",
+    "calibration_supplied": false,
+    "metrics": {
+      "fde_m": 0.734007435570577,
+      "ade_m": 0.7708438212905853,
+      "rmse_m": 0.7856836663918839,
+      "max_error_m": 1.1609474625465857
+    },
+    "note": "Approximate axis-only comparison is not calibrated benchmark accuracy."
+  },
+  "total_seconds": 24.236130400000093,
+  "open3d_version": "0.19.0",
+  "numpy_version": "1.26.0"
+}

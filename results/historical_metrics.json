@@ -1,0 +1,55 @@
+{
+  "provenance": "Recorded source notebook and report. Not recalculated; see corrected metrics.json.",
+  "data": {
+    "sequence": "00",
+    "scan_count": 142,
+    "frame_ids": [
+      0,
+      141
+    ],
+    "total_input_points": 17200381,
+    "ground_truth_rows": 4541,
+    "calibration_supplied": false
+  },
+  "notebook": {
+    "initial_pair_target": 0,
+    "initial_pair_source": 5,
+    "voxel_size_m": 0.5,
+    "icp_threshold_m": 2.0,
+    "reported_icp_converged": true,
+    "icp_converged_definition": "fitness > 0; not a true convergence proof",
+    "pair_transform_rounded": [
+      [
+        0.9998,
+        -0.0203,
+        -0.005,
+        3.6619
+      ],
+      [
+        0.0203,
+        0.9998,
+        -0.0001,
+        0.022
+      ],
+      [
+        0.005,
+        0.0,
+        1.0,
+        0.0538
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fde_m": 0.7509,
+    "ade_m": 0.813
+  },
+  "report": {
+    "fde_m": 0.7502,
+    "ade_m": 0.813
+  },
+  "caution": "Original poses list treats frame 5 as frame 1, skips frame 1 and later registers frame 5 again. Missing exact camera/LiDAR calibration; error metrics are historical and approximate."
+}
