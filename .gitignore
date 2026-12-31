@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments / Jupyter
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# IDE / OS / private configuration
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.env
+
+# Local dataset and generated runs
+data/kitti_sample/
+data/kitti_sample.zip
+data/kitti/
+data/calib.txt
+data/gt_pose_00.txt
+results/runs/
